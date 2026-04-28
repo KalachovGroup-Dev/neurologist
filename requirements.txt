@@ -1,0 +1,39 @@
+# torch==2.3.1 # Используется ROCm
+transformers==4.44.2
+accelerate==0.31.0
+# bitsandbytes==0.47.0 # Скомпилирован из исходников специально под ROCm 7.1.1
+peft==0.11.1
+
+# llama-index
+llama_index==0.10.46
+llama-index-llms-huggingface==0.2.3
+llama-index-embeddings-huggingface==0.2.2
+llama-index-embeddings-langchain==0.1.2
+llama-index-agent-openai>=0.2.0
+
+# langchain
+langchain==0.2.5
+langchain-community==0.2.5
+langchain-huggingface==0.0.3
+
+# утилиты
+ipython>=8.18
+pypdf==4.2.0
+pyvis==0.3.2
+sentencepiece>=0.1.99
+huggingface-hub==0.23.3
+
+# базовые
+numpy>=1.26.4
+packaging>=24.1
+pyyaml==6.0.1
+requests==2.31.0
+tqdm==4.66.4
+filelock==3.14.0
+regex==2024.5.15
+typing-extensions==4.12.2
+safetensors==0.4.3
+tokenizers==0.19.1
+
+# Phoenix отказывается работать на Python 3.12
+
